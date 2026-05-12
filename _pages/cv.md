@@ -9,6 +9,10 @@ redirect_from:
 
 {% include base_path %}
 
+Employment
+======
+* Assistant lecturer, John von Neumann University, 2025-.
+
 Education
 ======
 * Ph.D in Mathematics, University of Szeged, 2025-.
